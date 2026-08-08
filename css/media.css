@@ -1,0 +1,144 @@
+/* ========== TABLET (≥ 768px) ========== */
+@media (min-width: 768px) {
+  .container {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 60px;
+  }
+
+  .article-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .article-img {
+    width: 180px;
+  }
+
+  .article-img img {
+    height: 140px;
+  }
+
+  .authors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 40px;
+  }
+}
+
+/* ========== DESKTOP (≥ 1024px) ========== */
+@media (min-width: 1024px) {
+  .main-nav,
+  .subscribe-btn {
+    display: block;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+
+  /* Hero */
+  .hero-grid {
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .hero-content {
+    flex: 1;
+  }
+
+  .hero-image {
+    flex: 1.1;
+  }
+
+  .hero h1 {
+    font-size: 72px;
+  }
+
+  /* Latest Articles */
+  .latest-grid {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 36px;
+  }
+
+  .articles-col {
+    flex: 1.7;
+  }
+
+  .sidebar {
+    width: 320px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 110px;
+  }
+
+  /* Authors */
+  .authors-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Community */
+  .community-grid {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 50px;
+  }
+
+  .community-left {
+    flex: 1.15;
+  }
+
+  .community-right {
+    flex: 1;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1.8fr 1fr 1.4fr;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* ========== LARGE DESKTOP (≥ 1280px) ========== */
+@media (min-width: 1280px) {
+  *::selection {
+    background-color: #ffd15b;
+    color: black;
+  }
+
+  .container {
+    width: 86%;
+  }
+
+  .hero h1 {
+    font-size: 80px;
+  }
+
+  .section-header h2,
+  .section-title h2 {
+    font-size: 48px;
+  }
+
+  .sidebar {
+    width: 340px;
+  }
+}
